@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Datasets & checkpoints
+plant dataset/
+checkpoints/
+
+# Models & outputs
+*.h5
+*.xlsx
+*.png
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+
